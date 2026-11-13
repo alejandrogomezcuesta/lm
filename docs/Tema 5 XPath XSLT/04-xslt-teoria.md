@@ -6,7 +6,8 @@ De este tutorial, solo vamos a ver el elemento **`6.1. Elemento <xsl:value-of>`*
 
 ## Ejercicios para practicar
 
-[Descárgate este fichero](biblioteca-xslt.zip).
+* [Biblioteca XSLT](biblioteca-xslt.zip).
+* [Cuartel de héroes XSLT](cuartel-heroes-xslt.zip).
 
 Descomprímelo y abre la carpeta descomprimida con Visual Studio Code.
 
