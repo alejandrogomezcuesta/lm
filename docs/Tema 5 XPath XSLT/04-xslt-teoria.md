@@ -15,9 +15,28 @@ Descomprímelo y abre la carpeta descomprimida con Visual Studio Code.
 
 El esquema de cómo funciona xslt utilizando la función `<xslt:template>` lo tienes para descargártelo aquí.
 
+# Esquema de cómo funciona xslt
 
-* [Esquema de cómo funciona xslt](como-funciona-xslt.pdf){target="_blank"}.
-
+```mermaid
+flowchart TD
+    Inicio([Recorrer el XML nodo a nodo]) --> Coincide{¿El nodo N coincide<br/>con algún xsl:template?}
+    
+    %% Rama NO coincide
+    Coincide -- No --> TieneContenido{¿N tiene contenido<br/>de texto?}
+    TieneContenido -- Sí --> ImprimeN[Se imprime el contenido de N]
+    TieneContenido -- No --> SiguienteNodo
+    ImprimeN --> SiguienteNodo([Siguiente nodo])
+    
+    %% Rama SÍ coincide
+    Coincide -- Sí --> Transforma["Se ejecuta la transformación del xsl:template<br/>(si hay xsl:value-of, se pone el contenido de N)"]
+    Transforma --> Apply{¿Hay<br/>xsl:apply-templates?}
+    
+    Apply -- Sí --> SiguienteNodo
+    Apply -- No --> Saltar[Saltar el nodo N completo y sus hijos]
+    Saltar --> SiguienteNodo
+    
+    SiguienteNodo --> Inicio
+```
 
 ## Diferentes salidas para `<xsl:stylesheet>`
 
