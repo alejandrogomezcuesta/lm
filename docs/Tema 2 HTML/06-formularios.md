@@ -186,14 +186,13 @@ Algunos atributos permiten controlar los datos antes de enviarlos:
 - `required`: el campo debe estar relleno.
 - `minlength` y `maxlength`: límites de longitud del texto.
 - `min` y `max`: límites de valores numéricos o fechas.
-- `pattern`: expresión regular que debe cumplir el valor.
 - `checked`: deja una casilla o botón marcado inicialmente.
 - `disabled`: desactiva un campo.
 
 ```html
 <label for="telefono">Teléfono:</label>
 <input type="tel" id="telefono" name="telefono"
-       pattern="[0-9]{9}" maxlength="9" required>
+       maxlength="9" required>
 ```
 
 En este ejemplo, el teléfono debe tener exactamente nueve cifras.
