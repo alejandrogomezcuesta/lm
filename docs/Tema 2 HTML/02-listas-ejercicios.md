@@ -1,4 +1,4 @@
-# Ejercicios con listas
+# 2 Ejercicios con listas
 
 ## Ejercicio 1
 

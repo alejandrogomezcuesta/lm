@@ -1,4 +1,4 @@
-# Tablas
+# 3 Tablas
 
 Las tablas se utilizan para mostrar información organizada en filas y columnas.
 
